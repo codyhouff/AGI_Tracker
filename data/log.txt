@@ -1,0 +1,148 @@
+Phase_1_Monitoring_v6.8_Log_2025-08-22.txt
+=============================================================
+
+STATE HEADER — Updated 2025-08-22
+------------------------------------------------
+Scenario Mix (must sum to 100.0):
+• Baseline AGI/ASI Near: 62.0%   (Confidence ~65%)
+• Slow Grind (A): 12.0%      (Confidence ~50%)
+• AGI Winter (B): 6.0%       (Confidence ~35%)
+• AGI Utopia (C): 4.0%       (Confidence ~25%)
+• Compute Deflation (D): 10.0% (Confidence ~45%)
+• Policy/Export Shock (E): 4.0% (Confidence ~40%)
+• Taiwan Disruption (F): 2.0% (Confidence ~30%)
+
+Phase Mix (must sum to 100.0):
+• Phase‑1: 78.0%   (Confidence ~65%)
+• Phase‑2: 17.0%   (Confidence ~45%)
+• Phase‑3: 5.0%    (Confidence ~25%)
+
+Scoreboard:
+• Phase‑1 Continuity: 5 / 6
+• Phase‑2 Proximity: 1 / 6
+
+0) DATA HYGIENE
+• Primary sources preferred; ≥2 confirmations for structural calls.
+• Any missing metrics below are labeled DATA GAP and confidence haircuts applied.
+
+1) MARKET SNAPSHOT
+Date | Version | Sources Consulted | 10y Yield | DXY | WTI | MSFT/GOOGL/AMZN CapEx notes | HBM trend (QoQ) | CoWoS lead‑time (wks) | DC‑REIT commencements (m) | ETN B2B | POWL Backlog + GM | VRT DLC attach
+2025-08-22 | v6.8 | 10‑Q/K, earnings calls, IR releases | ~3.98% | ~98 | ~$69 | Record/“elevated” AI capex; AWS ramping | Tight / sold‑out | ≈12–24 (mixed) | DATA GAP (no explicit disclosure) | ≥1.0; backlog ↑ | Backlog $2.0B; GM ~30.7% | DATA GAP (commentary: rising)
+
+(Notes: see Section 2 citations in the run output accompanying this log for source links.)
+
+2) SCENARIO & PHASE CLASSIFICATION
+• Evidence→Weights applied per Main Appendix I.1 (HBM/CoWoS tight, infra backlogs rising, platform AI capex elevated; limited policy shocks; no acute Taiwan disruption).
+• Scenario Weights (sum = 100.0; Confidence rounded to nearest 5%):
+  - Baseline AGI/ASI Near: 62.0% (Conf 65%)
+  - Slow Grind (A): 12.0% (Conf 50%)
+  - AGI Winter (B): 6.0% (Conf 35%)
+  - AGI Utopia (C): 4.0% (Conf 25%)
+  - Compute Deflation (D): 10.0% (Conf 45%)
+  - Policy/Export Shock (E): 4.0% (Conf 40%)
+  - Taiwan Disruption (F): 2.0% (Conf 30%)
+
+• Phase Scores:
+  - Phase‑1 Continuity = 5/6  (AI capex strong; infra tight; HBM tight, CoWoS partially eased → Mixed)
+  - Phase‑2 Proximity = 1/6   (PLTR strong; no clean AI service margins; limited policy distribution signals)
+
+• Phase Mix (sum = 100.0):
+  - Phase‑1: 78.0% (Conf 65%)
+  - Phase‑2: 17.0% (Conf 45%)
+  - Phase‑3: 5.0%  (Conf 25%)
+
+3) TRIPWIRE CHECKS
+Item | Threshold | Latest Reading | TRIPPED | Why (1 line) | Confidence %
+GPU/HBM scarcity reverses | HBM −15–20% QoQ and/or CoWoS <12–16w (≥2 sources) | HBM sold‑out; CoWoS ≈12–24w | NO | HBM tight; CoWoS eased but mostly ≥12w; not a confirmed reversal | 70%
+Grid constraints worsen | DC‑REIT record signings w/ 9–12m lags; ETN/POWL B2B ≥1.1 & backlogs rising | Record bookings; ETN>1.0; POWL backlog ↑ | YES | Multiple infra vendors report rising backlogs; commencements lag DATA GAP | 65%
+Hyperscalers shift to custom silicon | Capex up >25–30% YoY AND custom ≥35% of adds at ≥2 hyperscalers | Custom rising; share not ≥35% verified | NO | Evidence of TPUs/Trainium growth but not ≥35% confirmed across 2 | 55%
+Export/regulatory shock | Final binding rules or taxes impact high‑end GPUs | None new | NO | No new final rules this run | 60%
+
+4) SHORT‑TERM TAX OVERRIDE
+Result: **Defer** (no existing positions; no structural forced sells).
+
+5) TAX‑SMART ACTIONS
+No Immediate structural trades (no holdings yet). All allocation changes handled via paycheck/lump‑sum plan below.
+
+6) SHADOW vs ACTUAL
+Ticker | Target % (Shadow) | Actual % | Δ (Deferred) | Tax‑lot Note
+NVDA 16.5 | 0.0 | +16.5 | New capital; deploy per Section 11
+ASML 9.5 | 0.0 | +9.5 | New capital; deploy per Section 11
+TSM 4.0 | 0.0 | +4.0 | New capital; deploy per Section 11
+MU 7.0 | 0.0 | +7.0 | New capital; deploy per Section 11
+CDNS 1.0 | 0.0 | +1.0 | New capital; deploy per Section 11
+ANET 3.0 | 0.0 | +3.0 | New capital; deploy per Section 11
+SMCI 3.5 | 0.0 | +3.5 | New capital; deploy per Section 11
+AVGO 5.5 | 0.0 | +5.5 | New capital; deploy per Section 11
+KLAC 2.0 | 0.0 | +2.0 | New capital; deploy per Section 11
+AMKR 2.0 | 0.0 | +2.0 | New capital; deploy per Section 11
+VRT 11.0 | 0.0 | +11.0 | New capital; deploy per Section 11
+DLR/EQIX 2.5 | 0.0 | +2.5 | Pick one per Main; deploy per Section 11
+ETN 3.0 | 0.0 | +3.0 | New capital; deploy per Section 11
+POWL 4.0 | 0.0 | +4.0 | New capital; deploy per Section 11
+NVT 1.5 | 0.0 | +1.5 | New capital; deploy per Section 11
+PWR 2.0 | 0.0 | +2.0 | New capital; deploy per Section 11
+URA 4.0 | 0.0 | +4.0 | New capital; deploy per Section 11
+CCJ 3.0 | 0.0 | +3.0 | New capital; deploy per Section 11
+MSFT 3.0 | 0.0 | +3.0 | New capital; deploy per Section 11
+GOOGL 1.0 | 0.0 | +1.0 | New capital; deploy per Section 11
+AMZN 1.0 | 0.0 | +1.0 | New capital; deploy per Section 11
+PLTR 3.0 | 0.0 | +3.0 | New capital; deploy per Section 11
+CRWD 2.0 | 0.0 | +2.0 | New capital; deploy per Section 11
+PHYS 2.5 | 0.0 | +2.5 | New capital; deploy per Section 11
+BTC 2.5 | 0.0 | +2.5 | New capital; deploy per Section 11
+
+7) “STILL OPTIMAL?” REVIEW
+Ticker | Conviction (1–10) | Bottleneck Intensity (↑/→/↓) | Better Substitute? (Y/N) | Swap? (pts) | Confidence %
+NVDA | 9 | → | N | 0.0 | 65%
+ASML | 9 | ↑ | N | 0.0 | 70%
+MU   | 8 | ↑ | N | 0.0 | 65%
+AVGO | 8 | ↑ | N | 0.0 | 60%
+ANET | 7 | ↑ | N | 0.0 | 60%
+VRT  | 9 | ↑ | N | 0.0 | 65%
+ETN  | 8 | ↑ | N | 0.0 | 60%
+POWL | 8 | ↑ | N | 0.0 | 60%
+KLAC | 7 | → | N | 0.0 | 55%
+SMCI | 6 | → | N | 0.0 | 50%
+
+Watchlist (Top‑15) re‑ranked: MRVL, CIEN, COHR, KLIC, ASMI, AMAT, LRCX, SPXC, MYRG, MTZ, GFS, SNPS, BESI, CEG, ORCL/CI (tactical). Sentinel (monitor‑only): AXON, KTOS. No Add/Swap today.
+
+8) MACRO OVERRIDES
+No macro override.
+
+9) EVENT CALENDAR & RISK WEEKS (next 6–8 weeks)
+• FOMC / CPI prints — mark as “risk weeks” for beta. (Exact dates: see calendar; not listing here.) 
+• Vendor earnings windows for ETN/POWL/VRT; MU; NVDA eco‑system.
+Reminder: non‑structural sleeve moves must respect ±6–8 pt guardrail.
+
+10) CHANGE LOG & DECISION JOURNAL
+2025-08-22 — Scenario: Baseline AGI/ASI Near 62% (Conf 65%); Phase‑1 78% (Conf 65%). Trades: none Immediate; all allocations via Section 11. Drivers: record AI capex; HBM tight; infra backlogs rising.
+Decision Journal (major): None this run.
+
+11) **BIWEEKLY PAYCHECK ALLOCATOR**
+Allocator Output — must total 100% of paycheck
+Name | % of Paycheck | On‑sale? (Y/N) | 30‑day Drawdown % | Below 50‑DMA? (Y/N) | Reason
+POWL | 18.0% | N | DATA GAP | DATA GAP | Switchgear scarcity + backlog leverage
+ETN  | 18.0% | N | DATA GAP | DATA GAP | Electrical Americas demand + backlog/B2B>1
+VRT  | 18.0% | N | DATA GAP | DATA GAP | Cooling/power bottleneck; record orders
+AVGO | 12.0% | N | DATA GAP | DATA GAP | Custom silicon & optics toll
+ANET | 10.0% | N | DATA GAP | DATA GAP | High‑speed networking share gains
+NVDA | 8.0%  | N | DATA GAP | DATA GAP | Marginal price‑setter; networking attach
+MU   | 8.0%  | N | DATA GAP | DATA GAP | HBM scarcity lever
+ASML | 6.0%  | N | DATA GAP | DATA GAP | Litho bottleneck drives cadence
+KLAC | 2.0%  | N | DATA GAP | DATA GAP | Metrology intensity rising
+
+12) PORTFOLIO UPDATE
+(a) New Shadow (post‑Immediate): unchanged (no Immediate structural trades).
+(b) Actual: capital in SPAXX pending staged deployment; follow Section 11 paycheck plan and baseline targets.
+Ranked Watchlist / Maybe‑Add: No Adds/Swaps recommended today.
+
+13) FINAL PLAIN‑ENGLISH SUMMARY
+• Scenario Status: Baseline arms race persists; infra and HBM tight; no new policy shocks.
+• Phase Status: Phase‑1 dominant (78%); Phase‑2 still a minority (17%). 
+• Optimal Stocks & Weights: Keep Baseline Targets (Appendix B) as today’s anchor.
+• What to do now: No structural trades. Begin staged deployment from SPAXX using the paycheck split above; continue every 2 weeks while Phase‑1 Continuity ≥4/6 and no structural breaks.
+• Why (quick): Hyperscaler capex at record; HBM sold‑out; infra backlogs rising; no fresh export shocks; custom silicon mix not yet at the “tilt” threshold.
+• Next Check‑In Focus: CoWoS lead‑time trend; DC‑REIT commencements disclosures; ETN Electrical Americas B2B; POWL backlog & GM; PLTR US‑commercial momentum; any binding export rulemaking.
+
+— End of run —

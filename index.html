@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AGI/ASI Tracker — Sectioned Report</title>
+  <link rel="icon" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<!-- Start with the sidebar collapsed to avoid any flash -->
+<body class="toc-closed">
+  <div class="header">
+    <button id="menu-btn" class="menu-btn">☰ Menu</button>
+    <div class="title">
+      <img src="assets/favicon.svg" alt="logo" />
+      <strong>AGI/ASI Tracker — Sectioned Report</strong>
+    </div>
+    <div class="spacer"></div>
+    <div class="meta small">Dark theme • Parses your run log and renders sections 1)–13)</div>
+  </div>
+
+  <div class="container">
+    <aside id="toc" class="toc"></aside>
+    <main id="main"></main>
+  </div>
+
+  <div id="error" class="err" style="text-align:center"></div>
+
+  <!-- Embedded fallback so it works when opened via file:// (no server required).
+       You can delete this block if you always host and use data/log.txt. -->
+  <script id="embedded-log" type="text/plain">
+  <!-- Paste your entire log here if you want it embedded as a fallback.
+       Otherwise leave it empty and the page will try to fetch data/log.txt,
+       or you can use the Upload button in the sidebar. -->
+
+       
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>

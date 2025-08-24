@@ -1,0 +1,113 @@
+{
+  "version": "1.0",
+  "updated": "2025-08-23",
+  "objectives": [
+    {
+      "id": "p1-capex",
+      "phase": "Phase 1 — The Arms Race",
+      "title": "Weighted hyperscaler AI capex growth",
+      "status": "Emerging",
+      "status_date": "2025-08-23",
+      "pillars": ["2A.i"],
+      "metric": "Weighted YoY capex (MSFT/GOOGL/AMZN; weight by LTM capex)",
+      "thresholds": {
+        "strong": "≥ +25–30% YoY for ≥2Q",
+        "mixed": "+10–25% YoY",
+        "weak": "< +10% or negative ≥2Q"
+      },
+      "how_to_track": [
+        "Use v6.12 log 2A.i table and weighted-mean math.",
+        "Primary: MSFT/GOOGL/AMZN filings & transcripts."
+      ],
+      "latest": { "weighted_yoy": "DATA GAP" },
+      "what_it_means": "Supports Phase-1 bottlenecks (compute & infra)."
+    },
+    {
+      "id": "p1-scarcity",
+      "phase": "Phase 1 — The Arms Race",
+      "title": "HBM & advanced-packaging scarcity",
+      "status": "Active",
+      "status_date": "2025-08-23",
+      "pillars": ["2A.ii"],
+      "metric": "Micron HBM backlog (months) + TSMC CoWoS (weeks)",
+      "thresholds": {
+        "strong": "HBM ≥12m AND CoWoS ≥16w",
+        "mixed": "HBM tight OR CoWoS 12–16w",
+        "weak": "Balanced / <12w"
+      },
+      "how_to_track": [
+        "Use v6.12 2A.ii; cite Micron/TSMC commentary."
+      ],
+      "latest": { "hbm_months": "DATA GAP", "cowos_weeks": "DATA GAP" },
+      "what_it_means": "If scarcity reverses for 2 prints, rotate per tripwires."
+    },
+    {
+      "id": "p1-infra-tight",
+      "phase": "Phase 1 — The Arms Race",
+      "title": "Infra tightness (grid-to-rack)",
+      "status": "Active",
+      "status_date": "2025-08-23",
+      "pillars": ["2A.iii"],
+      "metric": "ETN B2B & backlog; POWL backlog & GM; VRT DC orders/backlog & DLC attach; DLR commencements lag",
+      "thresholds": { "strong": "≥2 meet thresholds for 2 prints", "mixed": "1 item", "weak": "0 or cracks" },
+      "how_to_track": [
+        "Use v6.12 2A.iii: record sub-metrics and count."
+      ],
+      "latest": { "meet_count": "DATA GAP" },
+      "what_it_means": "Supports keeping Infra sleeve funded and stable."
+    },
+    {
+      "id": "p2-proximity",
+      "phase": "Phase 2 — The Messy Middle",
+      "title": "Phase-2 proximity (policy + operate/secure + platform margins)",
+      "status": "Emerging",
+      "status_date": "2025-08-23",
+      "pillars": ["2A.iv"],
+      "metric": "Funded programs; PLTR US-commercial YoY; CRWD net-new ARR; platform AI service margins",
+      "thresholds": { "strong": "All three hit for 2Q", "mixed": "Partial hits", "weak": "No progress" },
+      "how_to_track": [
+        "Use v6.12 2A.iv a/b/c; cite filings/transcripts."
+      ],
+      "latest": { "pltr_us_comm_yoy": "DATA GAP", "crwd_net_new_arr_m": "DATA GAP", "platform_margins": "DATA GAP" },
+      "what_it_means": "If rising, nudge toward Operate/Security & Platforms within guardrails."
+    },
+    {
+      "id": "scenario-ladder",
+      "phase": "All",
+      "title": "Scenario ladder resolution",
+      "status": "Active",
+      "status_date": "2025-08-23",
+      "pillars": ["3A"],
+      "metric": "Deterministic ladder E/F → C → B → D → A → Baseline",
+      "how_to_track": [
+        "Use v6.12 3A.i ladder checks and 3A.ii mix."
+      ],
+      "latest": { "current": "Baseline", "confidence": "DATA GAP" },
+      "what_it_means": "Controls high-level posture; tripwires flow from here."
+    },
+
+    
+    { "id": "s1-market-snapshot", "phase": "Phase 1 — The Arms Race", "title": "1) Market Snapshot", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "Rates, dollar, oil; quick context lines", "how_to_track": ["v6.12 §1"] },
+    { "id": "s4-tripwires", "phase": "All", "title": "4) Tripwires", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "If X ⇒ Do Y (structural, needs ≥2 sources)", "how_to_track": ["v6.12 §4A"] },
+    { "id": "s5-short-term-tax", "phase": "All", "title": "5) Short-Term Tax Override", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "Gate-1 Structural confirmed; Gate-2 Risk math > STCG", "how_to_track": ["v6.12 §5A"] },
+    { "id": "s6-tax-smart", "phase": "All", "title": "6) Tax-Smart Actions", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "Guardrails & labels Immediate/Deferred + Confidence", "how_to_track": ["v6.12 §6A"] },
+    { "id": "s7-allocation", "phase": "Phase 1 — The Arms Race", "title": "7) Main Allocation (Big Chart)", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "Ticker | Actual | Target | Δ | ST Sale? | Why?", "how_to_track": ["v6.12 §8A"] },
+    { "id": "s8-still-optimal", "phase": "Phase 1 — The Arms Race", "title": "8) Still Optimal Review", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "Conviction | Bottleneck | Better Sub? | Optimal? | Swap", "how_to_track": ["v6.12 §9A"] },
+    { "id": "s9-paycheck", "phase": "Phase 1 — The Arms Race", "title": "9) Paycheck Allocator", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "Underweight engine + Deal scanner; drift bands", "how_to_track": ["v6.12 §10A", "Annex Data Fetch Playbook"] },
+    { "id": "s10-calendar", "phase": "All", "title": "10) Event Calendar & Risk Weeks", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "Upcoming earnings/macro/policy windows", "how_to_track": ["v6.12 §11A"] },
+    { "id": "s11-change-log", "phase": "All", "title": "11) Change Log & Decision Journal", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "Scenario/Phase % changes; Hypothesis→Action→Outcome", "how_to_track": ["v6.12 §12A"] },
+    { "id": "s12-macro-overrides", "phase": "All", "title": "12) Macro Overrides", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "Explicit top-down overrides & rationale", "how_to_track": ["v6.12 §12A"] },
+    { "id": "s13-final-summary", "phase": "All", "title": "13) Final Summary", "status": "Not started", "status_date": "2025-08-23",
+      "metric": "Plain-English summary & actions", "how_to_track": ["v6.12 §13A"] }
+  ]
+}
