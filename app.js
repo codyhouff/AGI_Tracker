@@ -609,6 +609,7 @@ function renderTOC(tocEl, state, sections){
 
 // ---------- Mount ----------
 function mount(text){
+  window.__LAST_TEXT__ = text; // remember last loaded log for tab routing
   const {stateBlock, sections} = parseSections(text);
   const toc = document.getElementById('toc');
   const main = document.getElementById('main');
@@ -628,6 +629,112 @@ function mount(text){
   main.appendChild(el('div','footer','Built from your run log. Upload a new .txt to refresh.'));
 }
 
+// == NEW: Keep Dashboard clean (State + Events only), no 0–13 here ==
+function renderDashboardOnly(text){
+  const { stateBlock } = parseSections(text);
+  const toc = document.getElementById('toc');
+  const main = document.getElementById('main');
+  toc.innerHTML=''; main.innerHTML='';
+
+  // TOC with only STATE (no numbered sections on Dashboard)
+  renderTOC(toc, stateBlock || {}, []);   // pass empty sections list
+
+  if(stateBlock) renderScenarioPhase(main, stateBlock);
+  // Event cards stay on Dashboard
+  renderObjectivesSection(main);
+
+  main.appendChild(el('div','footer','— Dashboard —'));
+}
+
+// == Investing tab = ONLY sections 0..13 (no STATE at top) ==
+function renderInvesting(text){
+  const { /* stateBlock, */ sections } = parseSections(text); // ignore stateBlock on purpose
+  const toc = document.getElementById('toc');
+  const main = document.getElementById('main');
+  toc.innerHTML=''; 
+  main.innerHTML='';
+
+  // Filter numbered sections to 0..13 (inclusive)
+  const investSecs = (sections || []).filter(s=>{
+    const n = Number(s.id);
+    return Number.isFinite(n) && n >= 0 && n <= 13;
+  });
+
+  // TOC shows ONLY 0..13 for Investing
+  // If your renderTOC takes (toc, sections), keep just investSecs:
+  renderTOC(toc, {}, investSecs);
+
+  // Render ONLY sections 0..13
+  investSecs.forEach(sec=> renderSection(main, sec));
+
+  main.appendChild(el('div','footer','— Investing: sections 0–13 —'));
+}
+
+
+
+/* ---------- Tabs (tiny, opt-in) ---------- */
+function initTabs(){
+  const main = document.getElementById('main');
+  const tabsEl = document.getElementById('tabs');
+
+  function setActive(tab){
+    if (!tabsEl) return; // safe no-op if header didn't render yet
+
+    // Highlight the active tab
+    tabsEl.querySelectorAll('.tab').forEach(btn=>{
+      btn.classList.toggle('active', btn.dataset.tab === tab);
+    });
+
+    // Route
+    if (tab === 'dashboard') {
+      if (window.__LAST_TEXT__) {
+        // Dashboard = State + Events only (no 0–13)
+        renderDashboardOnly(window.__LAST_TEXT__);
+      }
+    } else if (tab === 'investing') {
+      if (window.__LAST_TEXT__) {
+        // Investing = State + sections 0..13
+        renderInvesting(window.__LAST_TEXT__);
+      }
+    } else {
+      // Lightweight placeholders for other tabs (unchanged)
+      main.innerHTML = '';
+      const card = el('div','card');
+      const titleMap = {
+        tracking: 'Tracking AI Progress',
+        mainline: 'Detailed Mainline Scenario'
+      };
+      card.appendChild(el('h2','', titleMap[tab] || tab));
+      card.appendChild(el('p','small','(Placeholder — dashboard remains unchanged)'));
+      main.appendChild(card);
+    }
+
+
+    // Persist + URL
+    localStorage.setItem('tab', tab);
+    if ((location.hash || '#').slice(1) !== tab) location.hash = tab;
+  }
+
+  // Click handling
+  tabsEl?.addEventListener('click', (e)=>{
+    const btn = e.target.closest('.tab');
+    if (!btn) return;
+    e.preventDefault();
+    setActive(btn.dataset.tab);
+  });
+
+  // Back/forward support
+  window.addEventListener('hashchange', ()=>{
+    const tab = (location.hash || '#dashboard').slice(1);
+    setActive(tab);
+  });
+
+  // Initial tab (hash > saved > default)
+  const start = (location.hash || '#' + (localStorage.getItem('tab') || 'dashboard')).slice(1);
+  setActive(start);
+}
+
+
 // ---------- Boot ----------
 (async function(){
   initMenu();
@@ -640,7 +747,7 @@ function mount(text){
     if(r.ok){
       const txt = await r.text();
       if(txt && txt.trim().length > 0){
-        mount(txt);
+        window.__LAST_TEXT__ = txt;
         loaded = true;
       }
     }
@@ -651,7 +758,7 @@ function mount(text){
     if(embedded){
       const txt = embedded.textContent || '';
       if(txt.trim().length > 0){
-        mount(txt);
+        window.__LAST_TEXT__ = txt;
         loaded = true;
       }
     }
@@ -660,4 +767,7 @@ function mount(text){
   if(!loaded){
     elErr.textContent = 'No log loaded. Use Upload to select a .txt run log.';
   }
+
+  // Initialize tabs after initial mount / error render
+  initTabs();  
 })();
