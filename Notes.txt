@@ -1,0 +1,76 @@
+Things to add?
+
+main display:
+predictions and graphs to event cards: https://ai-timeline.org/
+main lorizon tasks 50% graph from: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+
+Different tab? Investments:
+# Top 10 signals that your AI investments could surge
+
+Here’s the highest-signal → lower-signal stack I’d track to judge whether we’re moving toward your “AGI/ASI Near — dystopian-control leaning” path. Each item says what to measure, the “progressing” threshold, why it matters, and the best primary sources.
+
+
+Maybe add to the event cards how many points it adds to the senerios or phases. 
+
+
+Event Cards Format:
+
+The Arms Race                                   Active
+Hyperscaler AI CapEx Surge                                   Since 2025-03-12
+
+What to Look For:
+Sustained +25–30% YoY weighted capex across MSFT/GOOGL/AMZN. 
+Check IR/filings; compute weighted YoY using LTM capex weights. 
+
+Current Status: 
+Last 2Q strong; guidance constructive. 
+
+What this means and What to Do:
+something something. Maintain Phase-1 overweight in Infra & Compute; buy dips per rules. 
+
+Points allocated:
+Phase: Arms Race: +1.5, Messy Middle 2: +.5, New Order 3: 0, ASI Permanent Lock-In 4: 0
+Scenario: Mainline AGI/ASI Near: +2, Slow Grind: -1, AGI Winter: -1, AGI Utopia: 0, Compute Deflation: 0, Policy/Export Shock: 0, Taiwan Disruption: 0
+ 
+
+View Sources (down arrow) *clickable drop down*
+link source #1
+link source #2
+
+
+
+
+
+or 
+
+
+
+
+Phase: Phase 1 – The Arms Race     Scenario: Mainline AGI/ASI Near      Status: Active   Since 2025-03-12
+Title: Hyperscaler AI CapEx Surge
+
+What to look for
+• Sustained +25–30% YoY weighted hyperscaler capex (MSFT/GOOGL/AMZN), computed with LTM capex weights.
+
+Current status
+• Last 2Q prints meet Strong; guidance constructive; weighted YoY ≈ 27–30% (details in sources).
+
+What to do
+• Maintain Phase-1 overweight in Infra & Compute; buy fear dips per rules. 
+• Allocation hint: +1–2 pts Infra (VRT/ETN/POWL), +0.5 pt MU; **Deferred** if STCG gate fails.
+
+Confidence: 70%    Data freshness: Last checked 2025-08-18 • Next by: Q3 ER    Owner: You
+Falsifiers: (i) Weighted capex < +10% YoY for 2 prints; (ii) hyperscalers guide down AI DC capex.
+
+View sources ▾
+• Microsoft IR – Q2 FY25 capex commentary
+• Alphabet IR – Q2 2025 capex & “AI infrastructure” notes
+• Amazon IR – capex cadence & AWS DC spend
+
+
+
+
+
+
+
+
